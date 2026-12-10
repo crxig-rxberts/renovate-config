@@ -24,7 +24,7 @@ jobs:
         # directly in the origin URL (stored in the mounted .git/config) instead.
         run: git remote set-url origin "https://x-access-token:${{ secrets.RELEASE_IT_GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
 
-      - uses: juancarlosjr97/release-it-containerized@7cddd7fb91cef101125134bf1240f254735dcb55 # 2.2.28
+      - uses: juancarlosjr97/release-it-containerized@d3f006801e240b8ad020fe669ea0d5268c163066 # 2.2.29
         with:
           git_email: ${{ secrets.GIT_EMAIL }}
           git_username: ${{ secrets.GIT_USERNAME }}
