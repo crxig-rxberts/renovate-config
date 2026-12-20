@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.95](https://github.com/crxig-rxberts/renovate-config/compare/0.4.94...0.4.95) (2026-12-20)
+
+### Chores
+
+* **deps:** update juancarlosjr97/release-it-containerized action to v2.2.31 ([#99](https://github.com/crxig-rxberts/renovate-config/issues/99)) ([f18d5ea](https://github.com/crxig-rxberts/renovate-config/commit/f18d5eab9e2f84099b7b4aff1f85d4ae01dde80a))
+
 ## [0.4.94](https://github.com/crxig-rxberts/renovate-config/compare/0.4.93...0.4.94) (2026-12-11)
 
 ### Chores
